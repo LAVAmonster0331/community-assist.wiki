@@ -1,1 +1,0 @@
-The point to this is to help dayz server owners with files they may need but not be able to find. please feel free to use as you wish
